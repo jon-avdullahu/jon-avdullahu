@@ -1,81 +1,102 @@
-<h1 align="center">Hi there 👋 I'm Jon Avdullahu</h1>
+<div align="center">
 
-<p align="center">Software Developer · Security &amp; Malware Analysis Enthusiast</p>
+# Jon Avdullahu
 
----
+<a href="https://github.com/jon-avdullahu">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Developer;Security+%26+Malware+Analysis;.NET+%C2%B7+Python+%C2%B7+TypeScript;Building+reliable%2C+well-tested+software" alt="Typing SVG" />
+</a>
 
-### 📫 Contact
+<br/>
 
-- 🌐 [Malware Analysis Blog](https://jon-avdullahu.github.io/MalwareAnalysis-Blog/)
-- 🐙 [GitHub](https://github.com/jon-avdullahu)
+<a href="https://jon-avdullahu.github.io/MalwareAnalysis-Blog/"><img src="https://img.shields.io/badge/Blog-Malware%20Analysis-0d1117?style=for-the-badge&logo=hashnode&logoColor=58A6FF" alt="Blog"/></a>
+<a href="https://github.com/jon-avdullahu?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
----
+</div>
 
-### 🛠 Tech Stack
+<br/>
 
-#### Languages
+## About
 
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+I build backend services, tooling and apps with a focus on **correctness, testing and security**. Most of my work sits between software engineering and security operations: writing well-tested .NET and Python services, and analysing how malicious software and phishing campaigns actually work.
 
-#### Frameworks & Libraries
+- 🔭 Building security tooling for phishing triage and threat hunting
+- 🧪 Writing software with high test coverage and CI from day one
+- 🦠 Publishing malware analysis write-ups on my blog
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![xUnit](https://img.shields.io/badge/xUnit-5C2D91?style=flat&logo=dotnet&logoColor=white)
+<br/>
 
-#### Databases & Cloud
+## Tech Stack
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+<div align="center">
 
-#### DevOps & Tools
+**Languages**
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=cs,py,ts,js,dart,powershell,bash" alt="Languages"/>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=flat&logo=jekyll&logoColor=white)
+<br/><br/>
 
-#### Security
+**Frameworks & Runtime**
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,react,flutter" alt="Frameworks"/>
 
-![Malware Analysis](https://img.shields.io/badge/Malware%20Analysis-B22222?style=flat&logo=hackthebox&logoColor=white)
-![Phishing Triage](https://img.shields.io/badge/Phishing%20Triage-E67E22?style=flat&logo=maildotru&logoColor=white)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Microsoft Defender](https://img.shields.io/badge/Microsoft%20Defender-00A4EF?style=flat&logo=microsoft&logoColor=white)
+<br/><br/>
 
-#### Software Engineering
+**Data, Cloud & DevOps**
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=postgres,gcp,azure,terraform,docker,githubactions,git,linux" alt="Data, Cloud and DevOps"/>
 
-![Design Patterns](https://img.shields.io/badge/Design%20Patterns-E8710A?style=flat)
-![MVC](https://img.shields.io/badge/MVC-8E44AD?style=flat)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-00B4D8?style=flat)
-![Test-Driven](https://img.shields.io/badge/Testing%20%26%20CI-2EA043?style=flat)
+<br/><br/>
 
----
+**Security**
+<br/><br/>
+<img src="https://img.shields.io/badge/Malware_Analysis-161b22?style=flat-square&logoColor=white" alt="Malware Analysis"/>
+<img src="https://img.shields.io/badge/Phishing_Triage-161b22?style=flat-square" alt="Phishing Triage"/>
+<img src="https://img.shields.io/badge/Microsoft_Sentinel-161b22?style=flat-square&logo=microsoftazure&logoColor=58A6FF" alt="Microsoft Sentinel"/>
+<img src="https://img.shields.io/badge/Microsoft_Defender-161b22?style=flat-square&logo=microsoft&logoColor=58A6FF" alt="Microsoft Defender"/>
+<img src="https://img.shields.io/badge/KQL-161b22?style=flat-square" alt="KQL"/>
+<img src="https://img.shields.io/badge/SPF_%2F_DKIM_%2F_DMARC-161b22?style=flat-square" alt="Email authentication"/>
 
-### 🚀 Featured Projects
+</div>
 
-| Project | Description |
-|---|---|
-| [**PhishTriage**](https://github.com/jon-avdullahu/PhishTriage) | SecOps toolkit: phishing email triage (SPF/DKIM/DMARC, look-alike domains), KQL hunting queries for Defender & Sentinel, PowerShell KPI reports. |
-| [**ToolTrace**](https://github.com/jon-avdullahu/ToolTrace) | .NET 10 service for semiconductor equipment data — SEMI E10 tool states and out-of-spec sensor readings. ~95% test coverage. |
-| [**GreenHour**](https://github.com/jon-avdullahu/GreenHour) | Flutter app showing households when electricity is cheapest and greenest, with a TypeScript backend. |
-| [**MalwareAnalysis-Blog**](https://github.com/jon-avdullahu/MalwareAnalysis-Blog) | Open-source malware analysis blog built with Jekyll. |
+<br/>
 
----
+## Featured Work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jon-avdullahu&show_icons=true&theme=github_dark&hide_border=true" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jon-avdullahu&layout=compact&theme=github_dark&hide_border=true" height="160" alt="Top languages" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jon-avdullahu/PhishTriage">PhishTriage</a></h3>
+      <p>Security operations toolkit that triages user-reported phishing emails (SPF/DKIM/DMARC, look-alike domains, risky attachments), with KQL hunting queries for Microsoft Defender &amp; Sentinel and PowerShell KPI reports.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/KQL-0078D4?style=flat-square"/>
+      <img src="https://img.shields.io/badge/171_tests-2EA043?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jon-avdullahu/ToolTrace">ToolTrace</a></h3>
+      <p>.NET 10 service for semiconductor equipment data: ingests tool event logs, rejects bad data with a clear reason, and reports SEMI E10 tool states and out-of-spec sensor readings.</p>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+      <img src="https://img.shields.io/badge/xUnit-5C2D91?style=flat-square"/>
+      <img src="https://img.shields.io/badge/~95%25_coverage-2EA043?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jon-avdullahu/GreenHour">GreenHour</a></h3>
+      <p>Flutter app that tells households on dynamic electricity tariffs when power is cheapest and greenest, with A/B-tested upsell, referral flow and an analytics pipeline.</p>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jon-avdullahu/MalwareAnalysis-Blog">Malware Analysis Blog</a></h3>
+      <p>Open-source blogging platform where I publish malware analysis write-ups, built and hosted with Jekyll on GitHub Pages.</p>
+      <img src="https://img.shields.io/badge/Jekyll-CC0000?style=flat-square&logo=jekyll&logoColor=white"/>
+      <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <sub>Open to collaboration on security tooling and backend engineering.</sub>
+</div>

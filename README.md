@@ -3,11 +3,12 @@
 # Jon Avdullahu
 
 <a href="https://github.com/jon-avdullahu">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Developer;Platform+%26+DevOps;Security+%26+Malware+Analysis;Adapting+to+any+stack" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Platform+%26+DevOps;M.Sc.+Cyber+Security+Student;Adapting+to+any+stack" alt="Typing SVG" />
 </a>
 
 <br/>
 
+<a href="https://linkedin.com/in/jon-avdullahu"><img src="https://img.shields.io/badge/LinkedIn-jon--avdullahu-0d1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"/></a>
 <a href="https://jon-avdullahu.github.io/MalwareAnalysis-Blog/"><img src="https://img.shields.io/badge/Blog-Malware%20Analysis-0d1117?style=for-the-badge&logo=hashnode&logoColor=58A6FF" alt="Blog"/></a>
 <a href="https://github.com/jon-avdullahu?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
@@ -17,9 +18,11 @@
 
 ## About
 
-I'm a generalist developer. I pick up whatever the job needs, whether that's a backend service, a web or mobile app, or the infrastructure underneath it. I've built projects in .NET, Python, Node.js, React and Flutter, and I'm comfortable moving between them.
+I'm a full-stack developer with about two years of full-time experience building and running live platforms. I finished my B.Sc. in Computing and Information Technologies at RIT and I'm now doing an M.Sc. in Cyber Security at BTU Cottbus-Senftenberg.
 
-The work I enjoy most is platform/DevOps (cloud infrastructure with Terraform, containers, CI/CD pipelines) and security, mainly threat hunting, phishing triage and digging into how malware and phishing campaigns work.
+Most recently I was a platform engineering intern at 91Life, working on the Heart+ healthcare platform. I built a single sign-on service that assigns roles from Keycloak group membership, set up least-privilege PostgreSQL databases on Cloud SQL, and automated workflows between systems with n8n and Temporal. They offered me a full-time role at the end of it. Before that I spent a year and a half at NOVUS, where I led the revamp of the company's internal Business Management System and built client web apps with React, Next.js and NestJS.
+
+I'll work on whatever the job needs, but platform/DevOps and security are what I enjoy most. On the side I write up malware analysis on my blog.
 
 <br/>
 
@@ -29,19 +32,19 @@ The work I enjoy most is platform/DevOps (cloud infrastructure with Terraform, c
 
 **Languages**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=cs,py,ts,js,dart,powershell,bash" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,cs,dart,bash,powershell" alt="Languages"/>
 
 <br/><br/>
 
 **Frameworks & runtime**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,react,flutter" alt="Frameworks"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,express,dotnet,flutter" alt="Frameworks"/>
 
 <br/><br/>
 
 **Data, cloud & DevOps**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,gcp,azure,terraform,docker,githubactions,git,linux" alt="Data, Cloud and DevOps"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,gcp,azure,terraform,docker,kubernetes,githubactions,vercel,git,linux" alt="Data, Cloud and DevOps"/>
 
 <br/><br/>
 
@@ -94,5 +97,5 @@ The work I enjoy most is platform/DevOps (cloud infrastructure with Terraform, c
 <br/>
 
 <div align="center">
-  <sub>Open to opportunities in platform engineering, DevOps and security.</sub>
+  <sub>Open to working student roles in platform engineering, DevOps and security, in Berlin or remote.</sub>
 </div>

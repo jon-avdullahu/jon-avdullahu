@@ -17,15 +17,13 @@
 
 ## About
 
-I'm a generalist developer who picks up whatever the job needs, from backend services and web apps to mobile and infrastructure. The work I enjoy most is **platform/DevOps** and **security**: building infrastructure and pipelines, and digging into how malware and phishing campaigns actually work.
+I'm a generalist developer. I pick up whatever the job needs, whether that's a backend service, a web or mobile app, or the infrastructure underneath it. I've built projects in .NET, Python, Node.js, React and Flutter, and I'm comfortable moving between them.
 
-- ⚙️ Platform & DevOps: cloud infrastructure, Terraform, containers and CI/CD pipelines
-- 🛡️ Security: threat hunting, phishing triage and malware analysis
-- 🔄 Comfortable switching stacks: .NET, Python, Node.js, React, Flutter
+The work I enjoy most is platform/DevOps (cloud infrastructure with Terraform, containers, CI/CD pipelines) and security, mainly threat hunting, phishing triage and digging into how malware and phishing campaigns work.
 
 <br/>
 
-## Tech Stack
+## Tech stack
 
 <div align="center">
 
@@ -35,13 +33,13 @@ I'm a generalist developer who picks up whatever the job needs, from backend ser
 
 <br/><br/>
 
-**Frameworks & Runtime**
+**Frameworks & runtime**
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,react,flutter" alt="Frameworks"/>
 
 <br/><br/>
 
-**Data, Cloud & DevOps**
+**Data, cloud & DevOps**
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=postgres,gcp,azure,terraform,docker,githubactions,git,linux" alt="Data, Cloud and DevOps"/>
 
@@ -60,7 +58,7 @@ I'm a generalist developer who picks up whatever the job needs, from backend ser
 
 <br/>
 
-## Featured Work
+## Featured work
 
 <table>
   <tr>
@@ -72,7 +70,7 @@ I'm a generalist developer who picks up whatever the job needs, from backend ser
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/jon-avdullahu/gcp-and-terraform-DEVOPS">GCP &amp; Terraform</a></h3>
-      <p>Infrastructure as code on Google Cloud: provisioning a basic app with Terraform and automating its operations.</p>
+      <p>Terraform setup that provisions a basic app on Google Cloud and automates its operations.</p>
       <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
       <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
     </td>
@@ -86,7 +84,7 @@ I'm a generalist developer who picks up whatever the job needs, from backend ser
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/jon-avdullahu/MalwareAnalysis-Blog">Malware Analysis Blog</a></h3>
-      <p>Open-source blogging platform where I publish malware analysis write-ups, built and hosted with Jekyll on GitHub Pages.</p>
+      <p>My open-source blog for malware analysis write-ups, built with Jekyll and hosted on GitHub Pages.</p>
       <img src="https://img.shields.io/badge/Jekyll-CC0000?style=flat-square&logo=jekyll&logoColor=white"/>
       <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white"/>
     </td>

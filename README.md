@@ -18,11 +18,7 @@
 
 ## About
 
-I'm a full-stack developer with about two years of full-time experience building and running live platforms. I finished my B.Sc. in Computing and Information Technologies at RIT and I'm now doing an M.Sc. in Cyber Security at BTU Cottbus-Senftenberg.
-
-Most recently I was a platform engineering intern at 91Life, working on the Heart+ healthcare platform. I built a single sign-on service that assigns roles from Keycloak group membership, set up least-privilege PostgreSQL databases on Cloud SQL, and automated workflows between systems with n8n and Temporal. They offered me a full-time role at the end of it. Before that I spent a year and a half at NOVUS, where I led the revamp of the company's internal Business Management System and built client web apps with React, Next.js and NestJS.
-
-I'll work on whatever the job needs, but platform/DevOps and security are what I enjoy most. On the side I write up malware analysis on my blog.
+I'm a full-stack developer and M.Sc. Cyber Security student at BTU Cottbus-Senftenberg. I work across the whole stack and adapt quickly to new tools, but platform/DevOps and security are the areas I enjoy most. I also write about malware analysis on my blog.
 
 <br/>
 

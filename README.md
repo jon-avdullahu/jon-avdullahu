@@ -3,7 +3,7 @@
 # Jon Avdullahu
 
 <a href="https://github.com/jon-avdullahu">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Developer;Security+%26+Malware+Analysis;.NET+%C2%B7+Python+%C2%B7+TypeScript;Building+reliable%2C+well-tested+software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Developer;Platform+%26+DevOps;Security+%26+Malware+Analysis;Adapting+to+any+stack" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,11 +17,11 @@
 
 ## About
 
-I build backend services, tooling and apps with a focus on **correctness, testing and security**. Most of my work sits between software engineering and security operations: writing well-tested .NET and Python services, and analysing how malicious software and phishing campaigns actually work.
+I'm a generalist developer who picks up whatever the job needs, from backend services and web apps to mobile and infrastructure. The work I enjoy most is **platform/DevOps** and **security**: building infrastructure and pipelines, and digging into how malware and phishing campaigns actually work.
 
-- 🔭 Building security tooling for phishing triage and threat hunting
-- 🧪 Writing software with high test coverage and CI from day one
-- 🦠 Publishing malware analysis write-ups on my blog
+- ⚙️ Platform & DevOps: cloud infrastructure, Terraform, containers and CI/CD pipelines
+- 🛡️ Security: threat hunting, phishing triage and malware analysis
+- 🔄 Comfortable switching stacks: .NET, Python, Node.js, React, Flutter
 
 <br/>
 
@@ -69,14 +69,12 @@ I build backend services, tooling and apps with a focus on **correctness, testin
       <p>Security operations toolkit that triages user-reported phishing emails (SPF/DKIM/DMARC, look-alike domains, risky attachments), with KQL hunting queries for Microsoft Defender &amp; Sentinel and PowerShell KPI reports.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/KQL-0078D4?style=flat-square"/>
-      <img src="https://img.shields.io/badge/171_tests-2EA043?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/jon-avdullahu/ToolTrace">ToolTrace</a></h3>
-      <p>.NET 10 service for semiconductor equipment data: ingests tool event logs, rejects bad data with a clear reason, and reports SEMI E10 tool states and out-of-spec sensor readings.</p>
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-      <img src="https://img.shields.io/badge/xUnit-5C2D91?style=flat-square"/>
-      <img src="https://img.shields.io/badge/~95%25_coverage-2EA043?style=flat-square"/>
+      <h3><a href="https://github.com/jon-avdullahu/gcp-and-terraform-DEVOPS">GCP &amp; Terraform</a></h3>
+      <p>Infrastructure as code on Google Cloud: provisioning a basic app with Terraform and automating its operations.</p>
+      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
     </td>
   </tr>
   <tr>
@@ -98,5 +96,5 @@ I build backend services, tooling and apps with a focus on **correctness, testin
 <br/>
 
 <div align="center">
-  <sub>Open to collaboration on security tooling and backend engineering.</sub>
+  <sub>Open to opportunities in platform engineering, DevOps and security.</sub>
 </div>
